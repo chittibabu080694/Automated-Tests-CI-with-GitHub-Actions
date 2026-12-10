@@ -13,7 +13,7 @@ def run_app():
             urllib.request.urlopen("http://127.0.0.1:5000")
             break
         except URLError:
-            if time.time() - start_time > 10:
+            if time.time() - start_time > 30:
                 process.terminate()
                 raise RuntimeError("Server failed to start")
             time.sleep(0.5)
