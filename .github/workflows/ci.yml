@@ -19,3 +19,5 @@ jobs:
         run: start python app.py    
       - name: Run tests
         run: pytest
+      - name: build docker image
+        run: docker build -t my-app
