@@ -11,7 +11,7 @@ from urllib.error import URLError
 
 @pytest.fixture(scope="session", autouse=True)
 def run_app():
-    base_dir = os.path.abspath(__file__)
+    base_dir = os.path.dirname(__file__)
     app_path = os.path.join(base_dir, "..", "app.py")
     process = subprocess.Popen([sys.executable, app_path])
     time.sleep
