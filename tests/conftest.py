@@ -5,10 +5,14 @@ import sys
 import os
 import urllib.request
 
+
 from urllib.error import URLError
+
+
 @pytest.fixture(scope="session", autouse=True)
 def run_app():
-    app_path = os.path.abspath(os.path.join(os.path.dirname(__file__), ".." , "app.py"))
+    base_dir = os.path.abspath(__file__)
+    app_path = os.path.join(base_dir, "..", "app.py")
     process = subprocess.Popen([sys.executable, app_path])
     time.sleep
     start_time = time.time()
