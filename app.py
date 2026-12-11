@@ -13,9 +13,6 @@ def health():
 )
 def create_note():
     data = request.get_json()
-@app.route('/notes', methods=['POST'])
-def create_note():
-    data = request.get_json()
     if not data or 'content' not in data:
         return jsonify({'error': 'Bad request'}), 400
     # your existing logic to save the note
