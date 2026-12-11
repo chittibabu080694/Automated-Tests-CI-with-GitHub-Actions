@@ -4,8 +4,8 @@ import pytest
 import sys
 import os
 import urllib.request
-from urllib.error import URLError
 
+from urllib.error import URLError
 @pytest.fixture(scope="session", autouse=True)
 def run_app():
     app_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..","app.py"))
@@ -25,3 +25,4 @@ def run_app():
     yield
     process.terminate()
     process.wait()
+    
