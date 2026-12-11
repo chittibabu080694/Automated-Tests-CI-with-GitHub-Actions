@@ -8,7 +8,7 @@ import urllib.request
 from urllib.error import URLError
 @pytest.fixture(scope="session", autouse=True)
 def run_app():
-    app_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..","app.py"))
+    app_path = os.path.abspath(os.path.join(os.path.dirname(__file__), ".." , "app.py"))
     process = subprocess.Popen([sys.executable, app_path])
     time.sleep
     start_time = time.time()
@@ -25,4 +25,3 @@ def run_app():
     yield
     process.terminate()
     process.wait()
-    
