@@ -1,0 +1,2 @@
+This project sets up automated testing and continuous integration to maintain code quality. It uses pytest for automated test execution and flake8 for code linting, ensuring issues are caught early. A GitHub Actions workflow triggers automatically on push events to run the linter and test suite, automatically blocking bad code from merging into the main codebase.
+This repository also includes a multi-stage Dockerfile to streamline container builds alongside the automated tests and linter.
